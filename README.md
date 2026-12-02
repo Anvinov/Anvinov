@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/aventura.gif" alt="Escena animada de aventura en pixel art: un explorador recorre un paisaje al atardecer hacia un castillo" width="100%" />
 
-  # Hola, soy Anderson Vinasco 👋
+  # Hola, soy Anderson Vinasco
 
   **Estudiante de Ingeniería de Sistemas · Backend con Java y Spring Boot**  
   Popayán, Colombia
@@ -16,13 +16,13 @@ Me gusta construir servicios claros y seguros, y entender cómo se conectan con 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏘️ <a href="https://github.com/eversonLeandro/UrbanGuard-Front">UrbanGuard</a></h3>
+      <h3><a href="https://github.com/eversonLeandro/UrbanGuard-Front">UrbanGuard</a></h3>
       <p>Gestión de conjuntos residenciales. Colaboré en servicios de seguridad y trazabilidad; en Android implementé flujos de PQRS, historial de visitantes, perfil y funciones de rondas con NFC.</p>
       <p><strong>Mi aporte:</strong> <a href="https://github.com/eversonLeandro/UrbanGuard-Front/pull/43">PQRS para residentes</a> · <a href="https://github.com/eversonLeandro/UrbanGuard-Front/pull/58">historial de visitantes</a></p>
       <p><sub>Kotlin · Jetpack Compose · Java · Spring Boot · PostgreSQL</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/Julianlo3/turinauta">Turinauta</a></h3>
+      <h3><a href="https://github.com/Julianlo3/turinauta">Turinauta</a></h3>
       <p>Descubrimiento turístico en Popayán. Desarrollé y verifiqué el backend del MVP con Supabase: catálogo, rutas, visitas, sellos y colecciones. Definí reglas de cercanía, foto obligatoria y prevención de registros duplicados.</p>
       <p><strong>Mi aporte:</strong> backend y contrato de API; también colaboré en <a href="https://github.com/Julianlo3/turinauta/pull/2">vistas de Android</a>.</p>
       <p><sub>Supabase · PostgreSQL · Kotlin · Jetpack Compose</sub></p>
@@ -30,13 +30,13 @@ Me gusta construir servicios claros y seguros, y entender cómo se conectan con 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌍 <a href="https://github.com/BraianRey/Synaxis---Telepresencia-Turistica">Synaxis</a></h3>
+      <h3><a href="https://github.com/BraianRey/Synaxis---Telepresencia-Turistica">Synaxis</a></h3>
       <p>Plataforma de telepresencia turística. Contribuí a las apps móviles y al backend: integración de Keycloak, perfiles por rol, reservas y calificaciones de servicios.</p>
       <p><strong>Mi aporte:</strong> <a href="https://github.com/BraianRey/Synaxis---Telepresencia-Turistica/pull/47">roles en Keycloak</a> · <a href="https://github.com/BraianRey/Synaxis---Telepresencia-Turistica/pull/53">reservas</a> · <a href="https://github.com/BraianRey/Synaxis---Telepresencia-Turistica/pull/50">calificaciones</a></p>
       <p><sub>Java · Spring Boot · Keycloak · Kotlin · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ <a href="https://github.com/Anvinov/telepresence-deploy">Servicios y despliegue</a></h3>
+      <h3><a href="https://github.com/Anvinov/telepresence-deploy">Servicios y despliegue</a></h3>
       <p>Repositorio propio para experimentar con los servicios de gestión y streaming de telepresencia, autenticación, persistencia y comunicación en tiempo real.</p>
       <p><strong>Explorar:</strong> <a href="https://github.com/Anvinov/telepresence-deploy">código y documentación</a></p>
       <p><sub>Java 21 · Spring Boot · WebSocket · JPA · Flyway · PostgreSQL · Docker</sub></p>
