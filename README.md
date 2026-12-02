@@ -21,11 +21,25 @@ Contribuí a las aplicaciones móviles en Kotlin con pantallas de inicio, regist
 
 También puedes ver mi [repositorio de servicios y despliegue para telepresencia](https://github.com/Anvinov/telepresence-deploy), con Java, Spring Boot, Keycloak, WebSocket, JPA, Flyway, PostgreSQL y Docker.
 
-## Tecnologías y conocimientos
+## Tecnologías
 
-- **Backend e integración:** Java, Spring Boot, APIs REST, PostgreSQL, seguridad, microservicios, RabbitMQ, gRPC, arquitectura hexagonal y monolito modular.
-- **Móvil y herramientas:** Kotlin, Jetpack Compose, Git, GitHub, Docker, Supabase y Azure en proyectos académicos.
-- **Conocimientos complementarios:** Python, C#, C, C++ y un proyecto pequeño en Go; HTML, CSS y JavaScript a nivel básico; nociones de usabilidad, diseño de interfaces y evaluación heurística.
+**Backend y datos**  
+![Java](https://img.shields.io/badge/Java-264653?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-264653?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-264653?style=flat-square&logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-264653?style=flat-square&logo=rabbitmq&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-264653?style=flat-square&logo=supabase&logoColor=white)
+
+**Android**  
+![Kotlin](https://img.shields.io/badge/Kotlin-287271?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-287271?style=flat-square&logo=jetpackcompose&logoColor=white)
+
+**Herramientas**  
+![Git](https://img.shields.io/badge/Git-3D5A80?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-3D5A80?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-3D5A80?style=flat-square)
+
+También he trabajado con APIs REST, seguridad, microservicios, gRPC, arquitectura hexagonal y monolito modular. Tengo conocimientos complementarios de Python, C#, C y C++; hice un proyecto pequeño en Go. Manejo HTML, CSS y JavaScript a nivel básico, y tengo nociones de usabilidad, diseño de interfaces y evaluación heurística.
 
 Uso herramientas de IA como apoyo durante el desarrollo y reviso sus propuestas mediante análisis técnico y pruebas.
 
